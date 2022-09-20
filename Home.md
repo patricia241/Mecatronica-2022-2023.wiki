@@ -1,4 +1,4 @@
 Welcome to the Mecatronica-2022-2023 wiki!  
 # Encabezado de nivel 1
-Esto es una prueba
+Esto es una prueba  
 **Este texto está en negrita**
