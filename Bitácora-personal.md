@@ -3,6 +3,12 @@ Me llamo Patricia Colmenar Soler y estoy cursando el último año en Ingeniería
 Para saber más sobre la titulación pincha en el [enlace](https://www.urjc.es/universidad/calidad/3099-ingenieria-de-robotica-software#informacion-basica).  
 En el transcurso de mi formación he programado en diversos lenguajes como: **Python, C, C++, Java y ensamblador**. He trabajado con **Arduino, ROS, ROS2 y TIA Portal**. He usado diversos simuladores como **Gazebo, Pybullet, RobotStudio y Webots**. Como herramientas que ayudan en el desarrollo software he usado **Rviz y Rviz2**. Para aprender diversos algoritmos de navegación local y global he usado la plataforma Unibotics, en la asignatura de Robótica Móvil.  
 Prácticamente toda la carrera la he desarrollado en el sistema operativo Linux y manejo la shell, además sé hacer scripts de shell.  
+Como herramienta de diseño 3d he usado Blender. 
 
-![](https://www.canonicalrobots.com/images/cursos/ros-logo.png)![](https://logos-marcas.com/wp-content/uploads/2020/05/URJC-S%C3%ADmbolo.png)
+![](https://www.canonicalrobots.com/images/cursos/ros-logo.png)  
+* Mis intereses  
+Me llama la atención la visión artificial y sus aplicaciones en la robótica. También me interesa la seguridad en sistemas robóticos y el diseño de los robots.
+* Situación actual  
+Estoy en mi último curso y elegí como optativas Mecatrónica, para aprender la mecánica y electrónica de los robots y Seguridad en sistemas robóticos, ya que en sí todo el mundo de la ciberseguridad me llama mucho la atención y me gustaría aprender a proteger la información que manejamos con los robots ya que puede ser bastante peligrosa.  
 
+ 
