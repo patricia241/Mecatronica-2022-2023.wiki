@@ -11,4 +11,10 @@ Me llama la atención la visión artificial y sus aplicaciones en la robótica. 
 * Situación actual  
 Estoy en mi último curso y elegí como optativas Mecatrónica, para aprender la mecánica y electrónica de los robots y Seguridad en sistemas robóticos, ya que en sí todo el mundo de la ciberseguridad me llama mucho la atención y me gustaría aprender a proteger la información que manejamos con los robots ya que puede ser bastante peligrosa.  
 
- 
+# L1: Github y VSCode  
+En la primera sesión de la asignatura de Mecatrónica, realizamos un repositorio público de prueba llamado **Mecatronica-TEST**.  
+* En primer lugar aprendimos a clonar el repositorio y manejar git de manera gráfica con VSCode ya que por terminal ya sabíamos.
+* Para practicar escribimos en el README, incluimos una foto y un fichero.
+* Por último realicé los retos para practicar:
+  * Reto 1
+
