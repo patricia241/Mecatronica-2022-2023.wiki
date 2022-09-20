@@ -17,5 +17,6 @@ En la primera sesión de la asignatura de Mecatrónica, realizamos un repositori
 * Para practicar escribimos en el README, incluimos una foto y un fichero.
 * Por último realicé los retos para practicar:
   * Reto 1: He creado 4 ficheros con contenido, para subirlos los 4 en un único commit le he dado al +.  
-
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/add_multiple_files.png?raw=true)  
+Posteriormente escribí la descripción del commit, hice Ctrl-Enter y sincronicé. 
 
