@@ -27,5 +27,17 @@ Posteriormente escribí la descripción del commit, hice Ctrl-Enter y sincronic�
 He movido el resto de ficheros a la carpeta Prueba.  
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/reto3_b.png?raw=true)  
   * Reto 4: He añadido la línea ``` ![](Ejercicio2-img1.gif) ``` al README.md, he hecho commit y subido los cambios. El resultado fue el siguiente:  
-![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/reto4.png?raw=true)
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/reto4.png?raw=true)  
+# L2: Markdown y Github Wiki  
+En la segunda sesión de la asignatura de Mecatrónica:
+* Creamos este repositorio individual y otro para el proyecto grupal.  
+* Aprendimos que Markdown es un lenguaje de marcado ligero y qué era un metalenguaje. Además vimos como usarlo. 
+* Creamos esta wiki.
+* Por último realicé los retos para practicar:
+  * Reto 1: Empecé esta wiki escribiendo mi currículum.
+  * Reto 2: He empezado mi bitácora describiendo la sesión de laboratorios 1 y 2. La he organizado de la siguiente manera:  
+   1. Dentro de cada sesión, primero describo lo aprendido y hecho en clase.
+   2. Cada reto y cómo lo he ido desarrollando.
+   3. En caso de haber algún problema lo pondría como último punto.
+ 
 
