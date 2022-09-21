@@ -23,6 +23,6 @@ Posteriormente escribí la descripción del commit, hice Ctrl-Enter y sincronic�
   * Reto 2: Voy a subir dos imágenes, cada una con su propio commit.  
  ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/solution_r2.png?raw=true)  
   * Reto 3: He borrado el fichero prueba4.txt y he hecho un commit.  
-
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/reto3_a.png?raw=true)
 He movido el resto de ficheros a la carpeta Prueba. 
 
