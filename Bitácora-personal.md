@@ -27,5 +27,5 @@ Posteriormente escribí la descripción del commit, hice Ctrl-Enter y sincronic�
 He movido el resto de ficheros a la carpeta Prueba.  
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/reto3_b.png?raw=true)  
   * Reto 4: He añadido la línea ``` ![](Ejercicio2-img1.gif) ``` al README.md, he hecho commit y subido los cambios. El resultado fue el siguiente:  
-
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L1/reto4.png?raw=true)
 
