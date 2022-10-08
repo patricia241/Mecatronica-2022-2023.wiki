@@ -52,7 +52,7 @@ En esta clase aprendimos a manejar la herramienta Inkscape y como usarla para di
 
 * Ajuste a elementos: facilita colocar una línea u objeto encima de una guía, recta o punto concreto. 
 
-
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/ajuste_elem.png?raw=true)
 
 * Si queremos rotar un objeto, pulsamos dos veces sobre él y usamos las flechas para rotar.
 
