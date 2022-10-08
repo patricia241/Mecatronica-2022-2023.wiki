@@ -69,6 +69,7 @@ En esta clase aprendimos a manejar la herramienta Inkscape y como usarla para di
   3. Agrupar
 
 * Añadir capas
+
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/capas.png?raw=true)
 
 * Poner medidas exactas
