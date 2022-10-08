@@ -39,5 +39,28 @@ En la segunda sesión de la asignatura de Mecatrónica:
      1. Dentro de cada sesión, primero describo lo aprendido y hecho en clase.
      2. Cada reto y cómo lo he ido desarrollando.
      3. En caso de haber algún problema lo pondría como último punto.
- 
+ # L2-bis: Diseño 2D. Inkscape 
+En esta clase aprendimos a manejar la herramienta Inkscape y como usarla para dibujo técnico. Lo que más hemos utilizado ha sido: 
+* La herramienta para dibujar curvas Bezier y líneas rectas. Para hacer una recta se pulsa una vez con el botón izquierdo sobre el lienzo y dos veces para terminar el trazo. Para trazar una curva, pulsamos una vez y luego mantenemos pulsado. 
+
+* Editar nodos de trayecto o nodos de control, para modificar la recta o curva que hayamos realizado.
+
+* Ajuste a elementos: facilita colocar una línea u objeto encima de una guía, recta o punto concreto. 
+
+* Si queremos rotar un objeto, pulsamos dos veces sobre él y usamos las flechas para rotar.
+
+* Para unir objetos: 
+  1. Los seleccionamos con shift y botón izquierdo
+  2. Pulsamos en trayecto
+  3. Seleccionamos unión
+
+* Para agrupar objetos: 
+  1. Seleccionamos los objetos a agrupar
+  2. Seleccionamos objeto
+  3. Agrupar
+
+* Añadir capas
+
+* Poner medidas exactas
+
 
