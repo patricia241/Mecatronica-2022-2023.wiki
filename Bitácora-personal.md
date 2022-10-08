@@ -45,8 +45,10 @@ En esta clase aprendimos a manejar la herramienta Inkscape y como usarla para di
 
 
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/curvas_bezier.png?raw=true)
+
 * Editar nodos de trayecto o nodos de control, para modificar la recta o curva que hayamos realizado.
 
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/editar_nodos.png?raw=true)
 
 * Ajuste a elementos: facilita colocar una línea u objeto encima de una guía, recta o punto concreto. 
 
@@ -67,7 +69,9 @@ En esta clase aprendimos a manejar la herramienta Inkscape y como usarla para di
   3. Agrupar
 
 * Añadir capas
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/capas.png?raw=true)
 
 * Poner medidas exactas
 
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/medidas_exactas.png?raw=true)
 
