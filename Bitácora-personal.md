@@ -76,3 +76,5 @@ En esta clase aprendimos a manejar la herramienta Inkscape y como usarla para di
 
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L2-bis/images/medidas_exactas.png?raw=true)
 
+Para practicar he realizado los retos propuestos al final de la página: [Retos Inkscape](https://github.com/myTeachingURJC/Mecatronica/wiki/L2_bis:-Dise%C3%B1o-2D.-Inkscape). Estos retos resueltos se pueden encontrar en mi repo, en la carpeta L2-bis, con el nombre de reto*.svg. Deben abrirse con Inkscape, ya que el visor de Github no los muestra del todo bien.
+
