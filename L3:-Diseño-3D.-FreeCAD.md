@@ -19,4 +19,8 @@ El resultado de este reto fue:
 
 ¿Cómo realizar traslaciones y rotaciones en FreeCAD?
 
+1. Click derecho sobre el objeto a Transformar
+2. Click en Transformar
+3. Utilizar las flechas para desplazar el objeto y las esferas para rotar.
+
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto2.gif?raw=true)
