@@ -1,0 +1,1 @@
+En esta práctica tomamos un primer contacto con FreeCAD, configuramos el entorno, manejamos vistas y traslaciones, y por último contruimos algunas figuras a partir de geometrías básicas y operaciones de unir, cortar, etc. 
