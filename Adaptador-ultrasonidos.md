@@ -1,0 +1,12 @@
+Una vez que ya sabía manejarme con FreeCAD quise intentar diseñar por mí misma una pieza. Esta pieza se usará en el proyecto de Mecatrónica. 
+Teníamos un robot al que se le podían ir enganchando sensores o lo que se quisiese a unos perfiles de aluminio, además teníamos el sensor de ultrasonidos HC-SR04. 
+Mi intención era que el sensor quedara totalmente cubierto, dentro de una caja. Para que nuestro robot tuviera pinta de robot y no solo de una robot técnico, pensé en que los elementos ciculares del sensor podrían hacer de ojos y ponerle una sonrisa para ser más amigable. 
+
+## Primeros bocetos
+
+Algo principal a la hora de diseñar algo de 0, es tener un idea en la cabeza y pasarlo a papel, poniendo medidas que se irán ajustando conforme se diseñe. Hay que llegar a un diseño que cualquiera pueda mirar y pueda reproducir en una herramienta de diseño 3D. 
+
+
+## Conclusiones
+
+No es tan fácil que alguien haga un diseño y solamente tengamos que pasarlo a 3D como ponerse de 0 a diseñar, medir, mirar datasets, descargarse modelos para ver las medidas. Incluso pensar en como se va imprimir la pieza para darle más tolerancia o menos a las medidas. Este diseño después de ser impreso tuve que raspar con cuter algunas zonas ya que al imprimir las medidas no eran las que había en el diseño, por eso en el modelo 3D que he subido hay algunos cambios respecto a la pieza impresa. 
