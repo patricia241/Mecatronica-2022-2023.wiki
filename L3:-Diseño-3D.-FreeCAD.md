@@ -11,3 +11,12 @@ Se nos pide abrir 3 ventanas y que en cada una haya una vista diferente, planta,
 
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/Peek%202022-11-27%2011-18.gif?raw=true)
 
+## Reto 2: Traslaciones y rotaciones
+
+El resultado de este reto fue: 
+
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto2.png?raw=true)
+
+¿Cómo realizar traslaciones y rotaciones en FreeCAD?
+
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto2.gif?raw=true)
