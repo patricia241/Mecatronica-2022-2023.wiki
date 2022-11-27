@@ -6,6 +6,7 @@ Mi intención era que el sensor quedara totalmente cubierto, dentro de una caja.
 
 Algo principal a la hora de diseñar algo de 0, es tener un idea en la cabeza y pasarlo a papel, poniendo medidas que se irán ajustando conforme se diseñe. Hay que llegar a un diseño que cualquiera pueda mirar y pueda reproducir en una herramienta de diseño 3D. 
 
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/Adaptador_ultrasonidos/bocetos.JPEG?raw=true)
 
 ## Conclusiones
 
