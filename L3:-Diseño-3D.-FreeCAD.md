@@ -24,3 +24,19 @@ El resultado de este reto fue:
 3. Utilizar las flechas para desplazar el objeto y las esferas para rotar.
 
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto2.gif?raw=true)
+
+## Reto 3 - 8
+
+Todos se basan en usar figuras geométricas básicas y aplicarles operaciones booleanas. Los resultados fueron los siguientes: 
+
+![reto 3](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto3.png?raw=true)
+
+![reto4](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto4.png?raw=true)
+
+![reto5](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto5.png?raw=true)
+
+![reto6](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto6.png?raw=true)
+
+![reto7](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto7.png?raw=true)
+
+![reto8](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto8.png?raw=true)
