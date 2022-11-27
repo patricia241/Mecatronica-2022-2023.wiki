@@ -8,6 +8,17 @@ Algo principal a la hora de diseñar algo de 0, es tener un idea en la cabeza y 
 
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/Adaptador_ultrasonidos/bocetos.JPEG?raw=true)
 
+Al final, después de los cambios que sufrió, se usarán tornillos de 10mm M3 y tuercas M3. 
+
+## Piezas 3D
+El adaptador está compuesto por 3 piezas: Agarra perfil superior, agarra perfil inferior y tapa.
+
+### Agarra perfil superior 
+
+El perfil de aluminio es de 12 x 12 mm, por tanto las medidas internas de esta pieza coinciden con este ancho. Esta pieza no tuvo ningún problema desde su diseño en papel, al 3D y su posterior impresión.
+
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/Adaptador_ultrasonidos/agarra_perfil_sup.png?raw=true)
+
 ## Conclusiones
 
 No es tan fácil que alguien haga un diseño y solamente tengamos que pasarlo a 3D como ponerse de 0 a diseñar, medir, mirar datasets, descargarse modelos para ver las medidas. Incluso pensar en como se va imprimir la pieza para darle más tolerancia o menos a las medidas. Este diseño después de ser impreso tuve que raspar con cuter algunas zonas ya que al imprimir las medidas no eran las que había en el diseño, por eso en el modelo 3D que he subido hay algunos cambios respecto a la pieza impresa. 
