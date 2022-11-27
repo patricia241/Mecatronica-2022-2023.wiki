@@ -9,7 +9,7 @@ Se nos pide abrir 3 ventanas y que en cada una haya una vista diferente, planta,
 2. Para conseguir tener las ventanas en mosaico, pulsamos en **Ventanas** y posteriormente en **Mosaico**.
 3. Luego vamos pulsando cada ventana y poniendo la vista correspondiente.
 
-![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/Peek%202022-11-27%2011-18.gif?raw=true)
+![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/L3/images/reto1.gif?raw=true)
 
 ## Reto 2: Traslaciones y rotaciones
 
