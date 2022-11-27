@@ -36,6 +36,11 @@ En principio quería que los cilindros posteriores empujaran el sensor al final 
 ## Ensamblado 3D
 
 ![](https://github.com/patricia241/Mecatronica-2022-2023/blob/main/Adaptador_ultrasonidos/ensamblado.png?raw=true)
+
+## ¿Qué he aprendido?
+
+He aprendido como es el modus operandi a la hora de querer diseñar algo. En cuanto al diseño 3D, ha sido una gran ayuda para ver equivocaciones que en el papel no ví. He usado planos de desfase para el diseño 3D de los huecos de las tuercas, para mi la herramienta principal ha sido el apartado Part Design y hacerlo todo con bocetos y restricciones. Creo que puedo mejorar bastante a la hora de diseñar pensando en que sea parametizable para poder cambiar medidas sin que dé errores y quizás hasta el extremo de tener que hacerlo de nuevo.
+
 ## Conclusiones
 
 No es tan fácil que alguien haga un diseño y solamente tengamos que pasarlo a 3D como ponerse de 0 a diseñar, medir, mirar datasets, descargarse modelos para ver las medidas. Incluso pensar en como se va imprimir la pieza para darle más tolerancia o menos a las medidas. Este diseño después de ser impreso tuve que raspar con cuter algunas zonas ya que al imprimir las medidas no eran las que había en el diseño, por eso en el modelo 3D que he subido hay algunos cambios respecto a la pieza impresa. 
